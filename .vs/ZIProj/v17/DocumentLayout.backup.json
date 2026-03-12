@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marko\\source\\repos\\ZIProj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\encryptionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\encryptionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\filemetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\filemetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\foursquare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\foursquare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\lea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\lea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|c:\\users\\marko\\source\\repos\\ziproj\\ziproj\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\metadatamanager.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\metadatamanager.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\pcbcprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\pcbcprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\watchdogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\watchdogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\tcpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\tcpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\sha2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\sha2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|C:\\Users\\marko\\source\\repos\\ZIProj\\ziproj\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{00031E96-8BA2-40F7-AD4B-83234C63EB29}|ZIProj\\ZIProj.csproj|solutionrelative:ziproj\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MetadataManager.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MetadataManager.cs",
+              "RelativeDocumentMoniker": "ZIProj\\MetadataManager.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MetadataManager.cs*",
+              "RelativeToolTip": "ZIProj\\MetadataManager.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:34:34.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.cs",
+              "RelativeDocumentMoniker": "ZIProj\\MainForm.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.cs*",
+              "RelativeToolTip": "ZIProj\\MainForm.cs*",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAwwKIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:10:06.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.cs",
+              "RelativeDocumentMoniker": "ZIProj\\MainForm.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.cs [Design]*",
+              "RelativeToolTip": "ZIProj\\MainForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:02:59.165Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Logger.cs",
+              "RelativeDocumentMoniker": "ZIProj\\Logger.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Logger.cs*",
+              "RelativeToolTip": "ZIProj\\Logger.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:29:18.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lea.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Lea.cs",
+              "RelativeDocumentMoniker": "ZIProj\\Lea.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Lea.cs*",
+              "RelativeToolTip": "ZIProj\\Lea.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDoAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T15:59:50.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Foursquare.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Foursquare.cs",
+              "RelativeDocumentMoniker": "ZIProj\\Foursquare.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Foursquare.cs*",
+              "RelativeToolTip": "ZIProj\\Foursquare.cs*",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAwCsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T15:59:21.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\FileMetadata.cs",
+              "RelativeDocumentMoniker": "ZIProj\\FileMetadata.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\FileMetadata.cs",
+              "RelativeToolTip": "ZIProj\\FileMetadata.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T15:58:50.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EncryptionManager.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\EncryptionManager.cs",
+              "RelativeDocumentMoniker": "ZIProj\\EncryptionManager.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\EncryptionManager.cs",
+              "RelativeToolTip": "ZIProj\\EncryptionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:36:24.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PcbcProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\PcbcProcessor.cs",
+              "RelativeDocumentMoniker": "ZIProj\\PcbcProcessor.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\PcbcProcessor.cs",
+              "RelativeToolTip": "ZIProj\\PcbcProcessor.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAswGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:00:10.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Program.cs",
+              "RelativeDocumentMoniker": "ZIProj\\Program.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Program.cs*",
+              "RelativeToolTip": "ZIProj\\Program.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:42:41.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WatchdogService.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\WatchdogService.cs",
+              "RelativeDocumentMoniker": "ZIProj\\WatchdogService.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\WatchdogService.cs*",
+              "RelativeToolTip": "ZIProj\\WatchdogService.cs*",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:39:04.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TcpService.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\TcpService.cs",
+              "RelativeDocumentMoniker": "ZIProj\\TcpService.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\TcpService.cs*",
+              "RelativeToolTip": "ZIProj\\TcpService.cs*",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwDsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:01:21.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Sha2.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Sha2.cs",
+              "RelativeDocumentMoniker": "ZIProj\\Sha2.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\Sha2.cs*",
+              "RelativeToolTip": "ZIProj\\Sha2.cs*",
+              "ViewState": "AgIAAEYAAAAAAAAAAADwv0cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T16:00:28.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "ZIProj\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.Designer.cs",
+              "RelativeToolTip": "ZIProj\\MainForm.Designer.cs",
+              "ViewState": "AgIAAH8BAAAAAAAAAAAcwJIBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T17:26:07.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.resx",
+              "RelativeDocumentMoniker": "ZIProj\\MainForm.resx",
+              "ToolTip": "C:\\Users\\marko\\source\\repos\\ZIProj\\ZIProj\\MainForm.resx",
+              "RelativeToolTip": "ZIProj\\MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-07T17:26:09.267Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
